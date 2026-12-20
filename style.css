@@ -13,8 +13,8 @@ h1{font-size:clamp(46px,7.5vw,100px);letter-spacing:-2px}.hl{background:var(--k)
 .lead{max-width:540px;margin:24px 0 28px;font-size:20px}.btns{display:flex;gap:16px;flex-wrap:wrap}
 .term{margin-top:34px;max-width:540px;background:var(--k);color:#ddd;border:3px solid var(--k);box-shadow:7px 7px 0 var(--p);font:14px 'Space Mono',monospace}.term div{background:#fff;color:var(--k);padding:6px 12px;font-weight:700;border-bottom:3px solid var(--k)}.term pre{padding:14px;white-space:pre-wrap}.term b{color:var(--y)}.term u{color:var(--p);text-decoration:none}
 .hero-r{position:relative;justify-self:center;width:min(430px,86%)}
-.frame{border:5px solid var(--k);box-shadow:14px 14px 0 var(--p);transform:rotate(2.5deg);background:var(--b);aspect-ratio:3/4;overflow:hidden}
-.frame img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;display:block}
+.frame{border:5px solid var(--k);box-shadow:14px 14px 0 var(--p);transform:rotate(2.5deg);background:var(--b);aspect-ratio:1/1;overflow:hidden}
+.frame img{width:100%;height:100%;object-fit:cover;object-position:50% 50%;display:block}
 .st{position:absolute;background:#fff;border:3px solid var(--k);padding:6px 14px;font:900 15px 'Archivo Black';box-shadow:4px 4px 0 var(--k)}
 .s1{top:-14px;left:-26px;transform:rotate(-8deg);background:var(--p);color:#fff}.s2{bottom:30px;left:-34px;transform:rotate(5deg)}.s3{top:46%;right:-22px;transform:rotate(7deg);background:var(--b);color:#fff}
 .marq{background:var(--k);color:var(--y);font:22px 'Archivo Black';padding:14px 0;overflow:hidden;white-space:nowrap;border-bottom:4px solid var(--k)}
