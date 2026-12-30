@@ -1,1 +1,436 @@
-<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=index.html"><link rel="canonical" href="index.html"><title>PESO</title><a href="index.html">PESO</a>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Project index — PESO</title>
+<meta name="description" content="Every project Peso has shipped: عبّر, Code Boy, TRIDOMX, Waqfa, Sallam, Motor Control Lab, Modbus RTU Lab, Khadamat Barhamtosh, GeoRevivers and more.">
+<link rel="canonical" href="https://peso-is-here.vercel.app/projects.html">
+<meta name="theme-color" content="#F2EFE7">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Project index — PESO">
+<meta property="og:description" content="Every project Peso has shipped, with live links and the stack behind it.">
+<meta property="og:image" content="https://peso-is-here.vercel.app/images/og-card.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#list">Skip to list</a>
+
+<header class="bar">
+  <a class="bar__mark" href="index.html"><b>PESO</b><i>®</i></a>
+  <div class="bar__live" aria-hidden="true">
+    <span class="led"></span>
+    <span>RUN</span>
+    <span class="bar__scan">SCAN <b id="scan">0000</b> · <b id="scanms">12</b>ms</span>
+  </div>
+  <nav class="bar__nav">
+    <a href="index.html">Home</a>
+    <a href="index.html#work">Work</a>
+    <a href="index.html#about">About</a>
+    <a href="index.html#contact">Contact</a>
+  </nav>
+  <a class="btn btn--ghost btn--sm" href="cv.pdf" download>CV <span aria-hidden="true">↓</span></a>
+  <button class="bar__burger" aria-expanded="false" aria-controls="menu" aria-label="Menu">
+    <span></span><span></span>
+  </button>
+</header>
+
+<div class="menu" id="menu" hidden>
+  <a href="index.html">Home</a>
+  <a href="index.html#work">Work</a>
+  <a href="index.html#about">About</a>
+  <a href="index.html#contact">Contact</a>
+  <a href="cv.pdf" download>Download CV</a>
+</div>
+
+<main>
+  <section class="page-head">
+    <div class="page-head__sub">
+      <p class="meta">SHEET 02 / 02 · PROJECT INDEX</p>
+      <p class="meta">14 ENTRIES · 4 PLATFORMS <span class="yr">· 2025–2026</span></p>
+    </div>
+    <h1>The full <em>index.</em></h1>
+    <div class="page-head__sub">
+      <p>Everything below is built and shipped, most of it running right now on a free tier somewhere. Tap a row for the details, the stack and the links.</p>
+      <a class="btn btn--ghost btn--sm" href="index.html">← Back to sheet 01</a>
+    </div>
+  </section>
+
+  <div class="plates" aria-label="Screenshots">
+    <a class="platecard" data-cat="software" href="https://abber.surge.sh/" target="_blank" rel="noopener">
+      <img src="shots/abber.jpg" alt="عبّر homepage" loading="lazy">
+      <span>PLATE 01 · <span class="ar">عبّر</span></span>
+    </a>
+    <a class="platecard" data-cat="software" href="https://codeboy-academy.surge.sh/" target="_blank" rel="noopener">
+      <img src="shots/codeboy.jpg" alt="Code Boy homepage" loading="lazy">
+      <span>PLATE 02 · CODE BOY</span>
+    </a>
+    <a class="platecard" data-cat="control" href="https://peso-9900.github.io/sallam/" target="_blank" rel="noopener">
+      <img src="shots/sallam.jpg" alt="Sallam PLC simulator" loading="lazy">
+      <span>PLATE 03 · SALLAM</span>
+    </a>
+    <a class="platecard" data-cat="software" href="https://peso-9900.github.io/nebu/" target="_blank" rel="noopener">
+      <img src="shots/nebu.jpg" alt="Nebu storefront" loading="lazy">
+      <span>PLATE 04 · NEBU</span>
+    </a>
+    <a class="platecard" data-cat="community" href="https://barhamtosh.is-cool.dev/" target="_blank" rel="noopener">
+      <img src="shots/barhamtosh.jpg" alt="Khadamat Barhamtosh homepage" loading="lazy">
+      <span>PLATE 05 · BARHAMTOSH</span>
+    </a>
+    <a class="platecard" data-cat="software" href="https://geo-revivers-dashboard.vercel.app/" target="_blank" rel="noopener">
+      <img src="shots/geo.jpg" alt="GeoRevivers dashboard" loading="lazy">
+      <span>PLATE 06 · GEOREVIVERS</span>
+    </a>
+  </div>
+
+  <div class="filters" role="group" aria-label="Filter projects">
+    <button class="chip" data-filter="all" aria-pressed="true">All · 14</button>
+    <button class="chip" data-filter="software" aria-pressed="false">Software · 8</button>
+    <button class="chip" data-filter="control" aria-pressed="false">Control · 5</button>
+    <button class="chip" data-filter="community" aria-pressed="false">Community · 1</button>
+  </div>
+
+  <section class="plist" id="list">
+
+    <details class="pitem" data-cat="software" open>
+      <summary>
+        <span class="pitem__ref">01</span>
+        <span class="pitem__name"><b><span class="ar">عبّر</span> ABBER</b><span class="pitem__desc">Arabic speech in, clean English text out. Android, Windows, Linux and macOS.</span></span>
+        <span class="pitem__type">Product</span>
+        <span class="pitem__year">2026</span>
+        <span class="pitem__plus" aria-hidden="true">+</span>
+      </summary>
+      <div class="pitem__body">
+        <div>
+          <p>You speak in your own dialect and it returns English you can paste straight into a message, an email or a ticket. It keeps a dictionary of the words you teach it, so the name of your project stops coming out as a colour.</p>
+          <p>Ships as an Android app with its own keyboard, and as a desktop app for Windows, Linux and macOS. Accounts, a free translation quota and a paid tier run on Supabase.</p>
+          <ul class="tags"><li>Speech to text</li><li>Android + keyboard</li><li>Electron</li><li>Supabase</li></ul>
+          <div class="feature__links">
+            <a class="btn btn--sm" href="https://abber.surge.sh/" target="_blank" rel="noopener">Open the site ↗</a>
+            <a class="link" href="https://github.com/peso56875-rgb/abber-site/releases" target="_blank" rel="noopener">Downloads</a>
+          </div>
+        </div>
+        <div class="pitem__meta">
+          <b>Role</b>Everything: product, design, build, release
+          <b>Status</b>Live, shipped December 2026
+        </div>
+      </div>
+    </details>
+
+    <details class="pitem" data-cat="software">
+      <summary>
+        <span class="pitem__ref">02</span>
+        <span class="pitem__name"><b>CODE BOY</b><span class="pitem__desc">A programming academy for Egypt's Baccalaureate students.</span></span>
+        <span class="pitem__type">Platform</span>
+        <span class="pitem__year">2026</span>
+        <span class="pitem__plus" aria-hidden="true">+</span>
+      </summary>
+      <div class="pitem__body">
+        <div>
+          <p>Booking with a QR student card, a student portal with notes, videos, homework and quizzes, an in-browser code editor for 20+ languages, certificates, an installable app in Arabic and English, and an admin dashboard with attendance scanning, payments and reports.</p>
+          <p>Wallet payments are approved by hand, and content unlocks per student once the transfer is checked.</p>
+          <ul class="tags"><li>PWA</li><li>Supabase</li><li>Arabic first</li><li>Admin + student</li></ul>
+          <div class="feature__links">
+            <a class="btn btn--sm" href="https://codeboy-academy.surge.sh/" target="_blank" rel="noopener">Open the platform ↗</a>
+          </div>
+        </div>
+        <div class="pitem__meta">
+          <b>Role</b>Product and build
+          <b>Status</b>Built, content still being filled in
+        </div>
+      </div>
+    </details>
+
+    <details class="pitem" data-cat="software">
+      <summary>
+        <span class="pitem__ref">03</span>
+        <span class="pitem__name"><b>TRIDOMX</b><span class="ar">سوق الثقة</span><span class="pitem__desc">Arabic marketplace with verified sellers, stores, reels and live streams.</span></span>
+        <span class="pitem__type">Marketplace</span>
+        <span class="pitem__year">2026</span>
+        <span class="pitem__plus" aria-hidden="true">+</span>
+      </summary>
+      <div class="pitem__body">
+        <div>
+          <p>A trust-first marketplace: every seller is verified, every store has its own page, and buyers get reels and live streams on top of ordinary listings. React and TypeScript on Supabase, with a native app layer on top of the same site.</p>
+          <ul class="tags"><li>React</li><li>TypeScript</li><li>Supabase</li><li>Android wrapper</li></ul>
+          <div class="feature__links">
+            <a class="btn btn--sm" href="https://tridomx.com/" target="_blank" rel="noopener">tridomx.com ↗</a>
+          </div>
+        </div>
+        <div class="pitem__meta">
+          <b>Role</b>Build for the platform owner
+          <b>Status</b>Live
+        </div>
+      </div>
+    </details>
+
+    <details class="pitem" data-cat="control">
+      <summary>
+        <span class="pitem__ref">04</span>
+        <span class="pitem__name"><b>WAQFA</b><span class="ar">وقفة</span><span class="pitem__desc">Machine downtime tracking for small workshops.</span></span>
+        <span class="pitem__type">Control / ops</span>
+        <span class="pitem__year">2026</span>
+        <span class="pitem__plus" aria-hidden="true">+</span>
+      </summary>
+      <div class="pitem__body">
+        <div>
+          <p>The operator picks the machine, presses one button when it stops and picks a reason from five. The owner opens the dashboard and sees hours lost per machine, the cost at that machine's hourly rate, the biggest cause, and a ready-to-send weekly report.</p>
+          <p>Installs to the home screen and keeps working with no connection, because workshops do not have reliable internet.</p>
+          <ul class="tags"><li>Offline first</li><li>Arabic</li><li>PWA</li></ul>
+          <div class="feature__links">
+            <a class="btn btn--sm" href="https://peso-9900.github.io/waqfa/" target="_blank" rel="noopener">Open Waqfa ↗</a>
+          </div>
+        </div>
+        <div class="pitem__meta">
+          <b>Role</b>Product and build
+          <b>Status</b>Live
+        </div>
+      </div>
+    </details>
+
+    <details class="pitem" data-cat="control">
+      <summary>
+        <span class="pitem__ref">05</span>
+        <span class="pitem__name"><b>SALLAM</b><span class="ar">سلم</span><span class="pitem__desc">Arabic PLC ladder-logic simulator that actually runs.</span></span>
+        <span class="pitem__type">Control</span>
+        <span class="pitem__year">2026</span>
+        <span class="pitem__plus" aria-hidden="true">+</span>
+      </summary>
+      <div class="pitem__body">
+        <div>
+          <p>A ladder editor and a runner in the browser: contacts, coils, timers and counters executing on a scan cycle, wired to a virtual machine with a motor, a conveyor and outputs. Lessons walk through why a rung works, then let you break it.</p>
+          <ul class="tags"><li>Ladder logic</li><li>Scan cycle</li><li>Arabic</li><li>JavaScript</li></ul>
+          <div class="feature__links">
+            <a class="btn btn--sm" href="https://peso-9900.github.io/sallam/" target="_blank" rel="noopener">Open the simulator ↗</a>
+            <a class="link" href="https://github.com/Peso-9900/sallam" target="_blank" rel="noopener">Source</a>
+          </div>
+        </div>
+        <div class="pitem__meta">
+          <b>Role</b>Product and build
+          <b>Status</b>Live
+        </div>
+      </div>
+    </details>
+
+    <details class="pitem" data-cat="control">
+      <summary>
+        <span class="pitem__ref">06</span>
+        <span class="pitem__name"><b>MOTOR CONTROL LAB</b><span class="pitem__desc">DOL starter with seal-in and overload trip, in the browser.</span></span>
+        <span class="pitem__type">Control</span>
+        <span class="pitem__year">2026</span>
+        <span class="pitem__plus" aria-hidden="true">+</span>
+      </summary>
+      <div class="pitem__body">
+        <div>
+          <p>A direct-on-line motor starter you can operate: start, hold the contactor in with the seal-in, trip the overload and watch the ladder respond in real time next to the motor.</p>
+          <ul class="tags"><li>DOL starter</li><li>Overload</li><li>Ladder view</li></ul>
+          <div class="feature__links">
+            <a class="btn btn--sm" href="https://peso-9900.github.io/plc-motor-lab/" target="_blank" rel="noopener">Open the lab ↗</a>
+          </div>
+        </div>
+        <div class="pitem__meta">
+          <b>Role</b>Product and build
+          <b>Status</b>Live
+        </div>
+      </div>
+    </details>
+
+    <details class="pitem" data-cat="control">
+      <summary>
+        <span class="pitem__ref">07</span>
+        <span class="pitem__name"><b>MODBUS RTU LAB</b><span class="pitem__desc">Build real RTU frames, CRC included, and read the drive's reply byte by byte.</span></span>
+        <span class="pitem__type">Control</span>
+        <span class="pitem__year">2026</span>
+        <span class="pitem__plus" aria-hidden="true">+</span>
+      </summary>
+      <div class="pitem__body">
+        <div>
+          <p>You pick the slave, function code and register, the tool assembles the frame with a correct CRC-16, sends it to a simulated drive and shows the reply byte by byte with the CRC checked. Built for learning what the hex on a serial analyser actually means.</p>
+          <ul class="tags"><li>Modbus RTU</li><li>CRC-16</li><li>Serial</li></ul>
+          <div class="feature__links">
+            <a class="btn btn--sm" href="https://peso-9900.github.io/modbus-rtu-lab/" target="_blank" rel="noopener">Open the lab ↗</a>
+            <a class="link" href="https://github.com/Peso-9900/modbus-rtu-lab" target="_blank" rel="noopener">Source</a>
+          </div>
+        </div>
+        <div class="pitem__meta">
+          <b>Role</b>Product and build
+          <b>Status</b>Live
+        </div>
+      </div>
+    </details>
+
+    <details class="pitem" data-cat="control">
+      <summary>
+        <span class="pitem__ref">08</span>
+        <span class="pitem__name"><b>VOLTSENSE</b><span class="pitem__desc">Arduino voltmeter and ammeter: ADC, divider, ACS712, I2C LCD.</span></span>
+        <span class="pitem__type">Hardware</span>
+        <span class="pitem__year">2026</span>
+        <span class="pitem__plus" aria-hidden="true">+</span>
+      </summary>
+      <div class="pitem__body">
+        <div>
+          <p>A digital voltmeter and current meter built and simulated for MEC 354: voltage divider into the internal ADC, an ACS712 for current, an I2C LCD for the reading, and a Proteus simulation beside the real circuit. Built with a team of ten.</p>
+          <ul class="tags"><li>Arduino</li><li>ACS712</li><li>Proteus</li><li>Team of 10</li></ul>
+        </div>
+        <div class="pitem__meta">
+          <b>Role</b>Team project, MEC 354
+          <b>Status</b>Course project, 2026
+        </div>
+      </div>
+    </details>
+
+    <details class="pitem" data-cat="community">
+      <summary>
+        <span class="pitem__ref">09</span>
+        <span class="pitem__name"><b>KHADAMAT BARHAMTOSH</b><span class="ar">خدمات برهمتوش</span><span class="pitem__desc">A services directory for a whole village, built for people who are not tech-savvy.</span></span>
+        <span class="pitem__type">Community</span>
+        <span class="pitem__year">2026</span>
+        <span class="pitem__plus" aria-hidden="true">+</span>
+      </summary>
+      <div class="pitem__body">
+        <div>
+          <p>Doctors, teachers, craftsmen, drivers and emergency numbers for my village in Dakahlia, in one place: search, categories, provider pages, booking, provider dashboards and reviews, plus a village guide. Everything is large, in Arabic, and works on a cheap phone.</p>
+          <p>Also packaged as an Android app so people can install it once and stop hunting for the link.</p>
+          <ul class="tags"><li>Supabase</li><li>PWA + APK</li><li>Arabic</li><li>Community</li></ul>
+          <div class="feature__links">
+            <a class="btn btn--sm" href="https://barhamtosh.is-cool.dev/" target="_blank" rel="noopener">Open the site ↗</a>
+          </div>
+        </div>
+        <div class="pitem__meta">
+          <b>Role</b>Product and build, for the village
+          <b>Status</b>Live
+        </div>
+      </div>
+    </details>
+
+    <details class="pitem" data-cat="software">
+      <summary>
+        <span class="pitem__ref">10</span>
+        <span class="pitem__name"><b>GEOREVIVERS</b><span class="pitem__desc">Plastic-waste collection dashboard across universities.</span></span>
+        <span class="pitem__type">Dashboard</span>
+        <span class="pitem__year">2025</span>
+        <span class="pitem__plus" aria-hidden="true">+</span>
+      </summary>
+      <div class="pitem__body">
+        <div>
+          <p>Collection points, tonnage and recovery rates for plastic waste collected on campus and at other universities, with a section for the schools that send plastic in. Built for Delta University's sustainability work.</p>
+          <ul class="tags"><li>JavaScript</li><li>Vercel</li><li>Data viz</li></ul>
+          <div class="feature__links">
+            <a class="btn btn--sm" href="https://geo-revivers-dashboard.vercel.app/" target="_blank" rel="noopener">Open live ↗</a>
+            <a class="link" href="https://github.com/peso56875-rgb/GeoRevivers-Dashboard" target="_blank" rel="noopener">Source</a>
+          </div>
+        </div>
+        <div class="pitem__meta">
+          <b>Role</b>Build
+          <b>Status</b>Live
+        </div>
+      </div>
+    </details>
+
+    <details class="pitem" data-cat="software">
+      <summary>
+        <span class="pitem__ref">11</span>
+        <span class="pitem__name"><b>NEBU</b><span class="pitem__desc">Pharaonic streetwear storefront: catalogue, cart and checkout in a static build.</span></span>
+        <span class="pitem__type">Store</span>
+        <span class="pitem__year">2026</span>
+        <span class="pitem__plus" aria-hidden="true">+</span>
+      </summary>
+      <div class="pitem__body">
+        <div>
+          <p>An Egyptian heritage clothing label taken to the web: collections, product pages, quick view, cart and a checkout flow, in one hand-coded static build with no framework.</p>
+          <ul class="tags"><li>E-commerce</li><li>Cart + checkout</li><li>HTML / CSS / JS</li></ul>
+          <div class="feature__links">
+            <a class="btn btn--sm" href="https://peso-9900.github.io/nebu/" target="_blank" rel="noopener">Open the store ↗</a>
+          </div>
+        </div>
+        <div class="pitem__meta">
+          <b>Role</b>Design and build
+          <b>Status</b>Live
+        </div>
+      </div>
+    </details>
+
+    <details class="pitem" data-cat="software">
+      <summary>
+        <span class="pitem__ref">12</span>
+        <span class="pitem__name"><b>PESO PRAYER</b><span class="ar">صلاتي</span><span class="pitem__desc">Native Android prayer times and azkar app with adhan and background reminders.</span></span>
+        <span class="pitem__type">Android</span>
+        <span class="pitem__year">2026</span>
+        <span class="pitem__plus" aria-hidden="true">+</span>
+      </summary>
+      <div class="pitem__body">
+        <div>
+          <p>Prayer times, adhan, background reminders, tasbih and azkar, with Egyptian voice alerts. Written in Java as a native Android app, not a wrapped website.</p>
+          <ul class="tags"><li>Android</li><li>Java</li><li>Arabic</li></ul>
+          <div class="feature__links">
+            <a class="link" href="https://github.com/Peso-9900/peso-prayer" target="_blank" rel="noopener">Source</a>
+          </div>
+        </div>
+        <div class="pitem__meta">
+          <b>Role</b>Product and build
+          <b>Status</b>Built and in personal use
+        </div>
+      </div>
+    </details>
+
+    <details class="pitem" data-cat="software">
+      <summary>
+        <span class="pitem__ref">13</span>
+        <span class="pitem__name"><b>APEX SCREEN STUDIO</b><span class="pitem__desc">60 fps screen recorder for Windows with local storage and audio mixing.</span></span>
+        <span class="pitem__type">Desktop</span>
+        <span class="pitem__year">2026</span>
+        <span class="pitem__plus" aria-hidden="true">+</span>
+      </summary>
+      <div class="pitem__body">
+        <div>
+          <p>An Electron desktop recorder: 60 fps capture, microphone and system audio mixed together, files kept locally, and an installer with a desktop shortcut.</p>
+          <ul class="tags"><li>Electron</li><li>Screen capture</li><li>Audio mixing</li></ul>
+          <div class="feature__links">
+            <a class="link" href="https://github.com/peso56875-rgb/APEX" target="_blank" rel="noopener">Source</a>
+          </div>
+        </div>
+        <div class="pitem__meta">
+          <b>Role</b>Product and build
+          <b>Status</b>Built
+        </div>
+      </div>
+    </details>
+
+    <details class="pitem" data-cat="software">
+      <summary>
+        <span class="pitem__ref">14</span>
+        <span class="pitem__name"><b>RADIOLOGICAL ANATOMY EXAM</b><span class="pitem__desc">A final-style interactive exam with CT image identification and auto grading.</span></span>
+        <span class="pitem__type">Tool</span>
+        <span class="pitem__year">2026</span>
+        <span class="pitem__plus" aria-hidden="true">+</span>
+      </summary>
+      <div class="pitem__body">
+        <div>
+          <p>MCQ, true or false, completion and essay questions, CT image identification, a timer, a review pass and automatic results, built as a study tool for a medical student's final.</p>
+          <ul class="tags"><li>Education</li><li>Exam engine</li><li>Arabic</li></ul>
+          <div class="feature__links">
+            <a class="btn btn--sm" href="https://peso-9900.github.io/taqa-exam/" target="_blank" rel="noopener">Open the exam ↗</a>
+          </div>
+        </div>
+        <div class="pitem__meta">
+          <b>Role</b>Build
+          <b>Status</b>Live
+        </div>
+      </div>
+    </details>
+
+  </section>
+</main>
+
+<footer class="foot">
+  <p class="meta">DRAWN BY PESO · EGYPT · 2026</p>
+  <a class="foot__next" href="index.html">SHEET 01 — HOME <span aria-hidden="true">→</span></a>
+  <p class="meta meta--dim">NO TEMPLATE · HAND-CODED HTML, CSS &amp; SVG</p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

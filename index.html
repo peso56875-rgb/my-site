@@ -1,65 +1,393 @@
-<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>PESO | Developer & Mechatronics Student</title>
-<meta name="description" content="Peso: developer and mechatronics student from Egypt. Builder of Code Boy, GeoRevivers Dashboard, TRIDOMX and more.">
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PESO — Mechatronics &amp; Software</title>
+<meta name="description" content="Peso: mechatronics student at Delta University and self-taught developer. Web platforms, Android apps, PLC simulators and control work. Builder of عبّر and Code Boy.">
 <link rel="canonical" href="https://peso-is-here.vercel.app/">
-<meta name="theme-color" content="#FFE14D">
+<meta name="theme-color" content="#F2EFE7">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="PESO">
 <meta property="og:url" content="https://peso-is-here.vercel.app/">
-<meta property="og:locale" content="en_US">
-<meta property="og:locale:alternate" content="ar_EG">
-<meta property="og:title" content="PESO | Developer &amp; Mechatronics Student">
-<meta property="og:description" content="Peso: developer and mechatronics student from Egypt. Builder of Code Boy, GeoRevivers Dashboard, TRIDOMX and more.">
+<meta property="og:title" content="PESO — Mechatronics &amp; Software">
+<meta property="og:description" content="Mechatronics student at Delta University. I build the software, and the logic that runs the machines.">
 <meta property="og:image" content="https://peso-is-here.vercel.app/images/og-card.jpg">
-<meta property="og:image:secure_url" content="https://peso-is-here.vercel.app/images/og-card.jpg">
-<meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="PESO - developer and mechatronics student, with portrait and projects Code Boy, TRIDOMX">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="PESO | Developer &amp; Mechatronics Student">
-<meta name="twitter:description" content="Peso: developer and mechatronics student from Egypt. Builder of Code Boy, GeoRevivers Dashboard, TRIDOMX and more.">
-<meta name="twitter:image" content="https://peso-is-here.vercel.app/images/og-card.jpg">
-<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@500;700&family=Space+Mono:wght@400;700&family=Noto+Kufi+Arabic:wght@800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css"><script src="main.js" defer></script></head><body>
-<header><a class="logo" href="#top">PESO<small>by <i>CODE</i>BOY</small></a>
-<nav><a href="#work">Work</a><a href="#codeboy">Code Boy</a><a href="#about">About</a><a href="#contact">Contact</a></nav><a class="cta" href="#contact">Hire me</a></header>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#work">Skip to work</a>
 
-<section class="hero" id="top"><div class="hero-l">
-<p class="chip">● Open to projects</p>
-<h1>I BUILD<br><span class="hl">WEB</span> STUFF<em>_</em></h1>
-<p class="lead">Hi, I'm <b>Peso</b> <span class="ar">بيسو</span>. Mechatronics student, self-taught developer from Egypt. I build academies, dashboards, stores and tools people really use.</p>
-<div class="btns"><a class="btn" href="#work">See my work ↓</a><a class="btn alt" href="https://wa.me/201205201537">WhatsApp me</a></div>
-<div class="term"><div>peso.js</div><pre><u>const</u> peso = { role: <b>"Developer"</b>, uni: <b>"Delta University"</b>, grad: <b>2028</b>, now: <b>"building Code Boy"</b> };</pre></div></div>
-<div class="hero-r"><div class="frame"><img src="images/peso-hero.jpg" alt="Peso, developer and mechatronics student" width="1086" height="1086"></div>
-<span class="st s1">KEEP CODING</span><span class="st s2">13 PROJECTS</span></div></section>
+<!-- ============ TOP BAR ============ -->
+<header class="bar">
+  <a class="bar__mark" href="index.html"><b>PESO</b><i>®</i></a>
+  <div class="bar__live" aria-hidden="true">
+    <span class="led"></span>
+    <span>RUN</span>
+    <span class="bar__scan">SCAN <b id="scan">0000</b> · <b id="scanms">12</b>ms</span>
+  </div>
+  <nav class="bar__nav">
+    <a href="#work">Work</a>
+    <a href="projects.html">Index</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a class="btn btn--ghost btn--sm" href="cv.pdf" download>CV <span aria-hidden="true">↓</span></a>
+  <button class="bar__burger" aria-expanded="false" aria-controls="menu" aria-label="Menu">
+    <span></span><span></span>
+  </button>
+</header>
 
-<div class="marq"><div>REACT ✦ TYPESCRIPT ✦ JAVASCRIPT ✦ SUPABASE ✦ VITE ✦ TAILWIND ✦ ARDUINO ✦ PWA ✦ REACT ✦ TYPESCRIPT ✦ JAVASCRIPT ✦ SUPABASE ✦ VITE ✦ TAILWIND ✦ ARDUINO ✦ PWA ✦ </div></div>
+<div class="menu" id="menu" hidden>
+  <a href="#work">Work</a>
+  <a href="projects.html">Index</a>
+  <a href="#about">About</a>
+  <a href="#contact">Contact</a>
+  <a href="cv.pdf" download>Download CV</a>
+</div>
 
-<section id="work"><p class="eyebrow">01 / WORK</p><h2>REAL PROJECTS<em>.</em></h2><p class="sub">Everything here is on my GitHub or live on the web.</p>
-<div class="grid">
-<a class="card y wide rv" href="https://peso-9900.github.io/bso-academy/"><div><span class="tag">FLAGSHIP · IN PROGRESS</span><h3>CODE BOY</h3><p>An online programming academy for Egyptian Baccalaureate students. Booking, student portal, notes, videos, quizzes, a multi-language code editor, payments and an admin dashboard.</p><div class="tags"><i>SUPABASE</i><i>PWA</i><i>AR / EN</i></div><b class="go">Open the platform →</b></div>
-<div class="mock m-cb"><div class="mb"><u></u><u></u><u></u></div><div class="mc"><b>CODE<i>BOY</i></b><small>KEEP CODING</small><span>BOOK NOW</span></div></div></a>
-<a class="card b rv" href="https://barhamtosh.is-cool.dev/"><span class="tag">LIVE · COMMUNITY</span><h3>KHADAMAT BARHAMTOSH</h3><p>A services hub for my village in Dakahlia: doctors, teachers, craftsmen, drivers and emergency numbers in one place. Booking, provider dashboards, reviews and a village guide, built for people who are not tech-savvy.</p><div class="tags"><i>SUPABASE</i><i>PWA</i><i>ARABIC</i></div><b class="go">Open the site →</b></a>
-<a class="card rv" href="https://geo-revivers-dashboard.vercel.app"><span class="tag">LIVE</span><h3>GEOREVIVERS DASHBOARD</h3><p>Dashboard about plastic waste collection across universities.</p><div class="bars"><i style="--h:45%"></i><i style="--h:80%"></i><i style="--h:60%"></i><i style="--h:95%"></i><i style="--h:70%"></i></div><div class="tags"><i>JAVASCRIPT</i><i>VERCEL</i></div><b class="go">Open live →</b></a>
-<a class="card b rv" href="https://github.com/peso56875-rgb"><span class="tag">UNIVERSITY · MEC 354</span><h3>VOLTSENSE: DIGITAL VOLTMETER</h3><p>Arduino meter for voltage and current: internal ADC, voltage divider, ACS712 sensor, I2C LCD. Built with a team of 10.</p><div class="lcd">V: 12.4 &nbsp; I: 0.82A</div><div class="tags"><i>ARDUINO</i><i>PROTEUS</i></div></a>
-<a class="card rv" href="https://tridomx.com"><span class="tag">LIVE · MARKETPLACE</span><h3>TRIDOMX · سوق الثقة</h3><p>Arabic marketplace with verified sellers, stores, reels and live streams. React, TypeScript, Supabase and a native-app layer.</p><div class="tags"><i>REACT</i><i>TYPESCRIPT</i><i>SUPABASE</i></div><b class="go">tridomx.com →</b></a>
-<a class="card p rv" href="https://github.com/peso56875-rgb/peso-assignment-ai"><span class="tag">TOOL</span><h3>PESO ASSIGNMENT HELPER</h3><p>Arabic AI helper that prepares university assignments, ready to download.</p><div class="tags"><i>REACT</i><i>TYPESCRIPT</i><i>AI</i></div><b class="go">GitHub →</b></a>
-<a class="card rv" href="https://github.com/peso56875-rgb/APEX"><span class="tag">DESKTOP APP</span><h3>APEX SCREEN STUDIO</h3><p>60 FPS screen recorder with local storage and audio mixing.</p><div class="rec"><i></i>REC 00:42</div><div class="tags"><i>JAVASCRIPT</i></div><b class="go">GitHub →</b></a>
-<a class="card y rv" href="https://github.com/peso56875-rgb/english"><span class="tag">STUDY TOOL</span><h3>MEC 141 QUESTION BANK</h3><p>Interactive question bank for Introduction to Mechatronics.</p><div class="tags"><i>HTML</i><i>JAVASCRIPT</i></div><b class="go">GitHub →</b></a>
-<a class="card rv" href="https://github.com/peso56875-rgb/suar"><span class="tag">CONCEPT</span><h3>NUTRIVISION 3D AI</h3><p>A 3D food and nutrition idea running in the browser.</p><div class="tags"><i>HTML</i><i>3D</i></div><b class="go">GitHub →</b></a>
-<a class="card b rv" href="https://github.com/Peso-9900/peso-prayer"><span class="tag">ANDROID APP</span><h3>PESO PRAYER · صلاتي</h3><p>Native Android prayer-times and azkar app with adhan, background reminders, tasbih, and warm Egyptian voice alerts.</p><div class="tags"><i>ANDROID</i><i>JAVA</i><i>ARABIC</i></div><b class="go">GitHub →</b></a>
-<a class="card y rv" href="https://peso-9900.github.io/taqa-exam/"><span class="tag">LIVE · EDUCATION</span><h3>RADIOLOGICAL ANATOMY EXAM</h3><p>A full final-style interactive exam: MCQ, true/false, completion, lecture CT image identification, essays, timer, review, and automatic results.</p><div class="tags"><i>HTML</i><i>JAVASCRIPT</i><i>EXAM</i></div><b class="go">Open exam →</b></a>
-<a class="card p rv" href="https://github.com/Peso-9900/sallam"><span class="tag">MECHATRONICS LAB</span><h3>SALLAM PLC SIMULATOR</h3><p>Arabic browser-based PLC ladder-logic simulator with a working logic engine, virtual machine, timers, and counters.</p><div class="tags"><i>PLC</i><i>JAVASCRIPT</i><i>ARABIC</i></div><b class="go">GitHub →</b></a>
-<a class="card rv" href="https://github.com/Peso-9900/modbus-rtu-lab"><span class="tag">MECHATRONICS LAB</span><h3>MODBUS RTU LAB</h3><p>Builds real Modbus RTU frames with CRC-16, sends them to a simulated drive, and shows every reply byte. Companion project: PLC Motor Lab.</p><div class="tags"><i>MODBUS</i><i>CRC-16</i><i>HTML</i></div><b class="go">GitHub →</b></a>
-</div></section>
+<!-- ============ HERO ============ -->
+<main>
+<section class="hero" id="top">
+  <div class="hero__copy">
+    <p class="meta meta--rule">
+      <span>DWG PS-26-01</span><span>REV 04</span><span>SHEET 01 / 02</span>
+    </p>
 
-<section id="codeboy" class="cbsec"><div class="cbl"><p class="eyebrow">02 / THE BIG ONE</p><h2>CODE<em>BOY</em></h2><p>My life project: a platform that teaches programming from zero, in Arabic, to students in Egypt's new Baccalaureate track. No ads, no fluff, just code.</p><ul><li>Booking with a QR student card</li><li>Notes, videos, homework and quizzes</li><li>In-browser editor for 20+ languages</li><li>Installable app, Arabic and English</li></ul><a class="btn" href="https://peso-9900.github.io/bso-academy/">Visit Code Boy →</a></div>
-<div class="cbr"><div class="tile t1">SOMETHING<br>IS COOKING_</div><div class="tile t2">LOADING<br>87%</div><div class="tile t3">LOW HEAT.<br>BIG THINGS.</div><div class="tile t4">COMING<br>SOON</div></div></section>
+    <h1 class="display">
+      <span>SYSTEMS</span>
+      <span>THAT <em>move.</em></span>
+    </h1>
 
-<section id="about"><p class="eyebrow">03 / ABOUT</p><h2>THE <em>STORY.</em></h2>
-<div class="about"><div><p>I'm Peso. I study mechatronics engineering at Delta University (graduating 2028), and I teach myself software at night because I can't stop building.</p><p style="margin-top:14px">I like things that ship: an academy students log into, a dashboard people check, a store people buy from. Next up: teaching programming myself through Code Boy.</p><div class="skills"><span>JavaScript</span><span>TypeScript</span><span>React</span><span>Supabase</span><span>Tailwind</span><span>HTML/CSS</span><span>Arduino</span><span>Proteus</span></div></div>
-<ol class="tl"><li><b>2026</b> Launched TRIDOMX, GeoRevivers, Assignment Helper</li><li><b>2026</b> VoltSense digital voltmeter (team of 10)</li><li><b>NOW</b> Building Code Boy, the academy</li><li><b>2028</b> Mechatronics engineering graduate</li></ol></div></section>
+    <p class="lede">
+      Mechatronics student at Delta University, class of 2028. I build the software
+      and the logic underneath it: web platforms, Android and desktop apps, PLC simulators.
+    </p>
 
-<section id="contact" class="contact"><p class="eyebrow" style="color:#fff">04 / CONTACT</p><h2>LET'S <em>TALK.</em></h2><p class="sub">Got a project, a question, or a student who needs Code Boy? Message me.</p><div class="btns"><a class="btn" href="https://wa.me/201205201537">WhatsApp</a><a class="btn alt" href="mailto:peso56875@gmail.com">peso56875@gmail.com</a><a class="btn alt" href="https://github.com/Peso-9900">GitHub · Peso-9900</a><a class="btn alt" href="https://github.com/peso56875-rgb">GitHub · peso56875-rgb</a><a class="btn alt" href="https://www.facebook.com/profile.php?id=100016853079535">Facebook · Sun X Peso</a><a class="btn" href="cv.pdf" download>Download CV</div></section>
-<footer><b>PESO by CODE<i>BOY</i></b><span>© 2026 Peso</span><a href="#top">Back to top ↑</a><span><a href="https://github.com/Peso-9900">GitHub</a> · <a href="https://www.facebook.com/profile.php?id=100016853079535">Facebook</a> · <a href="mailto:peso56875@gmail.com">Email</a></span></footer></body></html>
+    <div class="hero__actions">
+      <a class="btn" href="#work">View the work <span aria-hidden="true">↓</span></a>
+      <a class="btn btn--ghost" href="projects.html">Full index <span aria-hidden="true">→</span></a>
+    </div>
+
+    <dl class="specs">
+      <div><dt>Shipped</dt><dd><b>14</b> projects</dd></div>
+      <div><dt>Runs on</dt><dd>Web · Android · Desktop</dd></div>
+      <div><dt>Now</dt><dd><span class="ar">عبّر</span> + Code Boy</dd></div>
+    </dl>
+  </div>
+
+  <figure class="plate">
+    <div class="plate__frame">
+      <img src="images/peso-hero.jpg" alt="Peso at a laptop in front of a PEP Arab control systems banner, a white hard hat on the desk" width="1072" height="1072">
+      <span class="reg reg--tl" aria-hidden="true"></span>
+      <span class="reg reg--tr" aria-hidden="true"></span>
+      <span class="reg reg--bl" aria-hidden="true"></span>
+      <span class="reg reg--br" aria-hidden="true"></span>
+
+      <span class="callout callout--a" aria-hidden="true">
+        <i></i>
+        <span class="callout__txt"><b>PLC TRAINING</b>PEP ARAB · Control Systems, through Delta University</span>
+      </span>
+      <span class="callout callout--b" aria-hidden="true">
+        <i></i>
+        <span class="callout__txt"><b>THE WORKSHOP</b>Every project on this page started here</span>
+      </span>
+    </div>
+
+    <figcaption class="titleblock">
+      <div class="tb__row"><span>DRAWN BY</span><b>Peso&nbsp;·&nbsp;Mohamed Abdelhamid Mohamed</b></div>
+      <div class="tb__row"><span>PROJECT</span><b>Personal portfolio</b></div>
+      <div class="tb__row"><span>LOCATION</span><b>Egypt</b></div>
+      <div class="tb__row"><span>DATE</span><b>2026-12-30</b></div>
+      <div class="tb__row"><span>SCALE</span><b>1 : 1</b></div>
+      <div class="tb__row tb__row--sig"><span>STATUS</span><b><span class="led"></span> Open to projects</b></div>
+    </figcaption>
+  </figure>
+</section>
+
+<!-- ============ FIGURE 01 — LADDER ============ -->
+<section class="fig" aria-labelledby="fig1">
+  <div class="fig__head">
+    <p class="meta" id="fig1">FIG. 01 — DOL STARTER, SEAL-IN CIRCUIT</p>
+    <p class="meta fig__hint">PRESS START<span class="fig__swipe"> · swipe the drawing →</span></p>
+  </div>
+
+  <div class="ladder" id="ladder">
+    <div class="ladder__svg">
+    <svg viewBox="0 0 720 250" role="img" aria-label="Ladder logic rung: start contact in parallel with a seal-in contact, in series with a stop contact and the motor coil">
+      <g class="wire">
+        <path d="M60 40 V210"/>
+        <path d="M60 110 H150"/>
+        <path d="M150 110 H190"/>
+        <path d="M230 110 H270"/>
+        <path d="M270 110 H350"/>
+        <path d="M390 110 H474"/>
+        <path d="M526 110 H660"/>
+        <path d="M660 40 V210"/>
+        <path d="M150 110 V190 H190"/>
+        <path d="M230 190 H270 V110"/>
+      </g>
+
+      <!-- START (NO) -->
+      <g class="contact" data-contact="start">
+        <path class="bar" d="M190 88 V132"/>
+        <path class="bar" d="M230 88 V132"/>
+        <path class="bridge" d="M190 110 H230"/>
+      </g>
+      <!-- SEAL-IN (NO) -->
+      <g class="contact" data-contact="seal">
+        <path class="bar" d="M190 168 V212"/>
+        <path class="bar" d="M230 168 V212"/>
+        <path class="bridge" d="M190 190 H230"/>
+      </g>
+      <!-- STOP (NC) -->
+      <g class="contact contact--nc" data-contact="stop">
+        <path class="bar" d="M350 88 V132"/>
+        <path class="bar" d="M390 88 V132"/>
+        <path class="bridge" d="M350 110 H390"/>
+        <path class="nc" d="M344 138 L396 82"/>
+      </g>
+
+      <circle class="node" cx="150" cy="110" r="4"/>
+      <circle class="node" cx="270" cy="110" r="4"/>
+
+      <!-- COIL -->
+      <g class="coil">
+        <circle cx="500" cy="110" r="26"/>
+        <path class="coil__m" d="M500 96 V124 M493 96 V124 M507 96 V124"/>
+      </g>
+
+      <!-- flow -->
+      <path class="flow" d="M60 110 H660"/>
+      <path class="flow flow--branch" d="M150 110 V190 H270 V110"/>
+
+      <text class="lbl" x="210" y="74" text-anchor="middle">I0.0 · START</text>
+      <text class="lbl" x="210" y="236" text-anchor="middle">Q0.0 · SEAL-IN</text>
+      <text class="lbl" x="370" y="74" text-anchor="middle">I0.1 · STOP</text>
+      <text class="lbl" x="500" y="64" text-anchor="middle">Q0.0 · MOTOR</text>
+      <text class="lbl lbl--dim" x="60" y="236" text-anchor="middle">L+</text>
+      <text class="lbl lbl--dim" x="660" y="236" text-anchor="middle">N</text>
+    </svg>
+    </div>
+
+    <div class="ladder__panel">
+      <div class="lamp" id="lamp"><span class="led"></span><b id="lamp-txt">IDLE</b></div>
+      <div class="fan" id="fan" aria-hidden="true">
+        <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="18"/><path d="M16 30V18l8 6 8-6v12"/></svg>
+      </div>
+      <div class="ladder__btns">
+        <button class="btn btn--sm" id="btn-start">Start</button>
+        <button class="btn btn--sm btn--ghost" id="btn-stop">Stop</button>
+      </div>
+    </div>
+  </div>
+  <p class="fig__note">A rung of the same logic I build for a living: contact in, coil out, and a seal-in so the machine keeps running when you let go.</p>
+</section>
+
+<!-- ============ WORK ============ -->
+<section class="work" id="work">
+  <header class="sec-head">
+    <p class="meta">02 — SELECTED WORK</p>
+    <h2>Things that <em>ship.</em></h2>
+    <p class="sec-head__note">Live links, real users, no mockups. Full list in the <a href="projects.html">index</a>.</p>
+  </header>
+
+  <!-- featured -->
+  <article class="feature">
+    <a class="feature__shot" href="https://abber.surge.sh/" target="_blank" rel="noopener">
+      <img src="shots/abber.jpg" alt="عبّر homepage: Arabic headline with two cartoon characters, download buttons for Android, Windows, Linux and macOS" loading="lazy">
+      <span class="feature__badge">PRJ-01 · LIVE</span>
+    </a>
+    <div class="feature__body">
+      <p class="meta">PRODUCT · 2026</p>
+      <h3><span class="ar">عبّر</span> Abber</h3>
+      <p>You speak Arabic in your own dialect and it hands you clean English text, ready to paste into a message or a document. Ships as an Android app and a desktop app for Windows, Linux and macOS, with accounts, a translation quota and a paid tier.</p>
+      <ul class="tags"><li>Voice + speech</li><li>Android</li><li>Electron desktop</li><li>Supabase</li></ul>
+      <div class="feature__links">
+        <a class="btn btn--sm" href="https://abber.surge.sh/" target="_blank" rel="noopener">Open the site <span aria-hidden="true">↗</span></a>
+        <a class="link" href="https://github.com/peso56875-rgb/abber-site/releases" target="_blank" rel="noopener">Downloads</a>
+      </div>
+    </div>
+  </article>
+
+  <article class="feature feature--rev">
+    <a class="feature__shot" href="https://codeboy-academy.surge.sh/" target="_blank" rel="noopener">
+      <img src="shots/codeboy.jpg" alt="Code Boy homepage in Arabic with yellow and green blocks and a code editor card" loading="lazy">
+      <span class="feature__badge">PRJ-02 · IN BUILD</span>
+    </a>
+    <div class="feature__body">
+      <p class="meta">PLATFORM · 2026</p>
+      <h3>Code Boy</h3>
+      <p>My life project: a programming academy for Egypt's Baccalaureate students. Booking with a QR student card, a student portal with notes, videos, quizzes and an in-browser editor for 20+ languages, wallet payments approved by hand, and an admin dashboard that runs the whole thing.</p>
+      <ul class="tags"><li>Arabic + English</li><li>PWA</li><li>Supabase</li><li>Admin + student portals</li></ul>
+      <div class="feature__links">
+        <a class="btn btn--sm" href="https://codeboy-academy.surge.sh/" target="_blank" rel="noopener">Open the platform <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </article>
+
+  <!-- index -->
+  <div class="index" role="list">
+    <div class="index__head" aria-hidden="true">
+      <span>REF</span><span>PROJECT</span><span>TYPE</span><span>YEAR</span><span></span>
+    </div>
+
+    <a class="row" role="listitem" href="https://tridomx.com/" target="_blank" rel="noopener">
+      <span class="row__ref">03</span>
+      <span class="row__name"><b>TRIDOMX</b><i class="ar">سوق الثقة</i><em>Arabic marketplace with verified sellers, stores, reels and live streams.</em></span>
+      <span class="row__type">Marketplace</span>
+      <span class="row__year">2026</span>
+      <span class="row__go" aria-hidden="true">↗</span>
+    </a>
+
+    <a class="row" role="listitem" href="https://peso-9900.github.io/waqfa/" target="_blank" rel="noopener">
+      <span class="row__ref">04</span>
+      <span class="row__name"><b>WAQFA</b><i class="ar">وقفة</i><em>Machine downtime tracking for small workshops: one tap to log a stop, hours and cost for the owner.</em></span>
+      <span class="row__type">Control / ops</span>
+      <span class="row__year">2026</span>
+      <span class="row__go" aria-hidden="true">↗</span>
+    </a>
+
+    <a class="row" role="listitem" href="https://peso-9900.github.io/sallam/" target="_blank" rel="noopener">
+      <span class="row__ref">05</span>
+      <span class="row__name"><b>SALLAM</b><i class="ar">سلم</i><em>Arabic PLC ladder-logic simulator: a real logic engine, a virtual machine, timers and counters, in the browser.</em></span>
+      <span class="row__type">Control</span>
+      <span class="row__year">2026</span>
+      <span class="row__go" aria-hidden="true">↗</span>
+    </a>
+
+    <a class="row" role="listitem" href="https://barhamtosh.is-cool.dev/" target="_blank" rel="noopener">
+      <span class="row__ref">06</span>
+      <span class="row__name"><b>KHADAMAT BARHAMTOSH</b><i class="ar">خدمات برهمتوش</i><em>Village services directory: doctors, teachers, craftsmen and emergency numbers, with bookings and provider dashboards.</em></span>
+      <span class="row__type">Community</span>
+      <span class="row__year">2026</span>
+      <span class="row__go" aria-hidden="true">↗</span>
+    </a>
+
+    <a class="row" role="listitem" href="https://geo-revivers-dashboard.vercel.app/" target="_blank" rel="noopener">
+      <span class="row__ref">07</span>
+      <span class="row__name"><b>GEOREVIVERS</b><em>Plastic-waste collection dashboard across universities: collection points, tonnage and recovery rates.</em></span>
+      <span class="row__type">Dashboard</span>
+      <span class="row__year">2025</span>
+      <span class="row__go" aria-hidden="true">↗</span>
+    </a>
+
+    <a class="row" role="listitem" href="projects.html">
+      <span class="row__ref">08</span>
+      <span class="row__name"><b>VOLTSENSE</b><em>Arduino voltmeter and ammeter: ADC, voltage divider, ACS712 and an I2C LCD. Team of ten, MEC 354.</em></span>
+      <span class="row__type">Hardware</span>
+      <span class="row__year">2026</span>
+      <span class="row__go" aria-hidden="true">→</span>
+    </a>
+  </div>
+</section>
+
+<!-- ============ CONTROL ============ -->
+<section class="control" id="control">
+  <header class="sec-head sec-head--wide">
+    <p class="meta">03 — CONTROL &amp; MACHINES</p>
+    <h2>The mechatronics <em>half.</em></h2>
+    <p class="sec-head__note">Trained on PLCs at PEP ARAB through Delta University. These are the tools I wanted and could not find, so I built them.</p>
+  </header>
+
+  <div class="control__grid">
+    <a class="card" href="https://peso-9900.github.io/sallam/" target="_blank" rel="noopener">
+      <span class="card__ref">CTL-01</span>
+      <h3>Sallam <span class="ar">سلم</span></h3>
+      <p>A full ladder editor and runner: contacts, coils, timers and counters executing on a real scan cycle, driving a virtual machine.</p>
+      <span class="card__go">Open <span aria-hidden="true">↗</span></span>
+    </a>
+    <a class="card" href="https://peso-9900.github.io/plc-motor-lab/" target="_blank" rel="noopener">
+      <span class="card__ref">CTL-02</span>
+      <h3>Motor Control Lab</h3>
+      <p>DOL starter with a seal-in circuit, overload trip and the ladder drawn live beside the motor.</p>
+      <span class="card__go">Open <span aria-hidden="true">↗</span></span>
+    </a>
+    <a class="card" href="https://peso-9900.github.io/modbus-rtu-lab/" target="_blank" rel="noopener">
+      <span class="card__ref">CTL-03</span>
+      <h3>Modbus RTU Lab</h3>
+      <p>Builds real RTU frames with CRC-16, sends them to a simulated drive and shows the reply byte by byte.</p>
+      <span class="card__go">Open <span aria-hidden="true">↗</span></span>
+    </a>
+    <a class="card card--hw" href="projects.html">
+      <span class="card__ref">HW-01</span>
+      <h3>VoltSense</h3>
+      <p>A voltmeter and ammeter built for MEC 354: divider into the ADC, ACS712 for current, I2C LCD for the reading. Team of ten.</p>
+      <span class="lcd"><i>V</i> 12.4<b>I</b> 0.82 A</span>
+      <span class="card__go">Details <span aria-hidden="true">→</span></span>
+    </a>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="about" id="about">
+  <header class="sec-head">
+    <p class="meta">04 — ABOUT</p>
+    <h2>The short <em>version.</em></h2>
+  </header>
+
+  <div class="about__grid">
+    <div class="about__text">
+      <p class="about__lede">I'm Peso. I study mechatronics engineering at Delta University and I have been building software the whole way through.</p>
+      <p>It started with websites for people around me and turned into platforms: an academy students log into, a village directory a whole town uses, a marketplace with sellers and stores. Alongside that, my course work pulled me into control: PLCs, motor starters, Modbus, sensors on a breadboard until the reading is right.</p>
+      <p>Most of what I know is self-taught, at night, from documentation and a lot of broken builds. What I care about is that a thing works when a real person uses it, on a phone, on a slow connection, in Arabic.</p>
+      <p>The long game is Code Boy: teaching programming in Arabic to the students coming up behind me.</p>
+      <div class="about__links">
+        <a class="btn btn--sm btn--ghost" href="cv.pdf" download>Download CV <span aria-hidden="true">↓</span></a>
+        <a class="link" href="https://www.linkedin.com/in/mohamed-abdelhamid-mohamed-4975a1333/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+
+    <div class="revs">
+      <p class="meta">REVISION HISTORY</p>
+      <table>
+        <tbody>
+          <tr><th>REV A</th><td><b>2025</b>First web builds: dashboards, study tools, GeoRevivers.</td></tr>
+          <tr><th>REV B</th><td><b>2025</b>TRIDOMX marketplace: React, TypeScript, Supabase.</td></tr>
+          <tr><th>REV C</th><td><b>2026</b>Control work: Sallam, Motor Control Lab, Modbus RTU, VoltSense.</td></tr>
+          <tr><th>REV D</th><td><b>2026</b><span class="ar">عبّر</span> shipped on Android, Windows, Linux and macOS.</td></tr>
+          <tr><th>REV E</th><td><b>2028</b>BSc Mechatronics, Delta University (expected).</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="contact" id="contact">
+  <div class="contact__head">
+    <p class="meta">05 — CONTACT</p>
+    <h2>Let's build <em>something.</em></h2>
+  </div>
+  <div class="contact__rows">
+    <a class="crow" href="https://wa.me/201205201537" target="_blank" rel="noopener">
+      <span>WhatsApp</span><b>+20 120 520 1537</b><i aria-hidden="true">↗</i>
+    </a>
+    <a class="crow" href="mailto:peso56875@gmail.com">
+      <span>Email</span><b>peso56875@gmail.com</b><i aria-hidden="true">↗</i>
+    </a>
+    <a class="crow" href="https://github.com/Peso-9900" target="_blank" rel="noopener">
+      <span>GitHub</span><b>Peso-9900</b><i aria-hidden="true">↗</i>
+    </a>
+    <a class="crow" href="https://www.linkedin.com/in/mohamed-abdelhamid-mohamed-4975a1333/" target="_blank" rel="noopener">
+      <span>LinkedIn</span><b>Mohamed Abdelhamid</b><i aria-hidden="true">↗</i>
+    </a>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <p class="meta">DRAWN BY PESO · EGYPT · 2026</p>
+  <a class="foot__next" href="projects.html">SHEET 02 — FULL PROJECT INDEX <span aria-hidden="true">→</span></a>
+  <p class="meta meta--dim">NO TEMPLATE · HAND-CODED HTML, CSS &amp; SVG</p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
